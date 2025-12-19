@@ -1,0 +1,272 @@
+* {
+    font-family: "Times New Roman", Times, serif;
+}
+body {
+    background-color: lightblue !important;
+}
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #0051ff;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+    color: #a6ff00;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #222;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+#skills ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+#skills li {
+    margin: 8px 0;
+}
+
+/* Contact Form */
+form {
+    max-width: 400px;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form textarea {
+    height: 80px;
+}
+
+button {
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: auto;
+}
+
+/* Full width only where needed */
+.full-width {
+    width: 100%;
+}
+
+
+button:hover {
+    background-color: 
+    #002fff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: 
+    #0084ff;
+    color: white;
+}
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;   /* 👈 THIS centers the image */
+}
+
+#social {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px 40px;
+}
+
+#social h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.social-item {
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+}
+
+.social-label {
+    font-weight: bold;
+    min-width: 100px;
+}
+
+.social-item a {
+    color: #0011ff;
+    text-decoration: none;
+}
+
+.social-item a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
+#social a {
+    color: #0a66c2;
+    text-decoration: none;
+}
+
+#social a:hover {
+    text-decoration: underline;
+    color: #ff0022;
+}
+:root {
+    --primary-color: #0059ff;
+    --secondary-color: #0a66c2;
+    --background-color: #ff0000;
+}
+header {
+    background-color: var(--primary-color);
+}
+section {
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* existing styles */
+    margin: 20px;
+    padding: 30px;
+    border-radius: 8px;
+}
+section {
+    background-color: rgba(255, 0, 0, 0.85);
+}
+.dark-mode {
+    background-color: #111;
+    color: rgb(255, 0, 0);
+}
+/* Default (Light Mode) */
+body {
+    background-color: #e6f6fb;
+    color: black;
+}
+
+
+
+/* Default section style (LIGHT MODE) */
+section {
+    background-image: url("./images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+#aboutToggleBtn {
+    margin: 10px 20px;
+    padding: 6px 14px;
+    font-size: 14px;
+}
+#about {
+    display: block;
+}
+/* ===== DARK MODE (FORCE APPLY) ===== */
+body.dark-mode {
+    background-color: #121212 !important;
+    color: white !important;
+}
+
+body.dark-mode section {
+    background-color: #1e1e1e !important;
+}
+
+body.dark-mode header {
+    background-color: #0a58ca !important;
+}
+
+body.dark-mode a {
+    color: #90caf9 !important;
+}
+/* LIGHT GREY DARK MODE */
+body.dark-mode {
+    background-color: #dcdcdc;
+    color: #111;
+}
+
+body.dark-mode section {
+    background-image: url("./images/bg.jpg");
+    background-color: rgba(240, 240, 240, 0.9);
+}
+
+body.dark-mode header {
+    background-color: #0a58ca;
+}
+/* ===== IMAGE SLIDER CENTERING ===== */
+
+.slider-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-img {
+    width: 220px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.slider-buttons {
+    display: flex;
+    gap: 15px;
+}

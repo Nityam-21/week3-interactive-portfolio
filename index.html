@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<header>
+    <h1>Nityam Mishra</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#social">Connect</a>
+        <a href="#contact">Contact</a>
+    </nav>
+   <button id="themeToggle" type="button" onclick="toggleMode()">
+    🌙 / ☀️
+</button>
+
+</header>
+
+<body>
+<section id="slider">
+    <h2>Image Slider</h2>
+
+    <div class="slider-container">
+        <img 
+            id="sliderImage" 
+            src="./images/profile.jpg" 
+            alt="Slider Image"
+            class="slider-img"
+        >
+
+        <div class="slider-buttons">
+            <button onclick="prevImage()">Prev</button>
+            <button onclick="nextImage()">Next</button>
+        </div>
+    </div>
+</section>
+
+   <section id="todo">
+    <h2>My To-Do List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+</section>
+
+
+    <!-- About Section -->
+    <button id="aboutToggleBtn" onclick="toggleAbout()">
+        Hide About Section
+    </button>
+    <section id="about">
+        <h2>About Me</h2>
+       <img src="./images/profile.jpg" class="profile-pic" alt="Profile Photo">
+
+        <p>
+            Hello! My name is <b>Nityam Mishra</b>. I am a passionate learner and aspiring developer.
+            I enjoy creating websites and learning new technologies. This portfolio showcases
+            my basic skills and contact details.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript (Basic)</li>
+            <li>Responsive Web Design</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" id="name">
+
+            <label>Email:</label>
+            <input type="email" id="email">
+
+            <label>Message:</label>
+            <textarea id="message"></textarea>
+
+            <p id="error" style="color:red;"></p>
+
+            <button class="full-width">Send Message</button>
+
+        </form>
+
+
+    </section>
+    <section id="social">
+        <h2>Connect with me socially</h2>
+        <div class="social-item">
+            <span class="social-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/nityam-mishra-a81012330/" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/nityam-mishra
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 My Portfolio | Designed by Nityam Mishra</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
